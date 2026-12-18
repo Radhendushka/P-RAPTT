@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "P-RAPTT: A Correction to RAPTT via Permutation Calibration"
+authors:
+  - family-names: "Srivastava"
+    given-names: "Radhendushka"
+type: software
+version: "1.0.0"
