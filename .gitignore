@@ -1,0 +1,13 @@
+# Local R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Generated documentation
+README.html
+
+# Operating-system files
+.DS_Store
+Thumbs.db
