@@ -200,10 +200,17 @@ For pooled observations $W=(X^\top,Y^\top)^\top$, let $N=n_1+n_2$, $H_N=I_N-\mat
 
 The observed aggregate is the average of the projected Hotelling p-values. It is a statistic, not itself a calibrated p-value. The Monte Carlo permutation rank and p-value are defined by equation (10) of the manuscript:
 
-$$
-\rho=1+\sum_{b=1}^{B}\mathbf{1}\{\bar\theta^*_{m,g_b}\leq\bar\theta^*_{m,g_0}\},
-\qquad \vartheta_B=\frac{\rho}{B+1}.
-$$
+
+```math
+\rho=1+\sum_{b=1}^{B}\mathbf{1}
+\left\{
+\bar{\theta}^{\ast}_{m,g_b}
+\leq
+\bar{\theta}^{\ast}_{m,g_0}
+\right\},
+\qquad
+\vartheta_B=\frac{\rho}{B+1}.
+```
 
 P-RAPTT rejects the null hypothesis when $\vartheta_B\leq\alpha$. The weak comparison includes ties, ensuring the conservative rank convention. Under the manuscript's no-ties conditions, the rank is exactly discrete-uniform and the attainable rejection probability is $\lfloor(B+1)\alpha\rfloor/(B+1)$. The smallest possible p-value is $1/(B+1)$; for example, `B=999` permits the nominal level 0.05 under those conditions. Choose $B$ so that $\alpha(B+1)\geq1$ if rejection is to be possible.
 
